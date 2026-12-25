@@ -346,7 +346,8 @@ int main()
 ：
 
 ```text
-<img width="958" height="476" alt="image" src="https://github.com/user-attachments/assets/e4d824d9-06ef-4f92-ad86-e61a6802f649" />
+<img width="962" height="484" alt="image" src="https://github.com/user-attachments/assets/359ded7c-d925-44a4-a631-2a2f907c9c7f" />
+
 
 
 
