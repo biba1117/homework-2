@@ -346,13 +346,8 @@ int main()
 ：
 
 ```text
-A(x) = 3x^2 + 2x + 1
-B(x) = 1x - 1
-A + B = 3x^2 + 3x + 0
-A * B = 3x^3 - 1x^2 - 1x - 1
-A(2) = 17
-B(2) = 1
-```
+<img width="948" height="449" alt="image" src="https://github.com/user-attachments/assets/b55d5e55-9a33-4cdf-ba55-ebea18f7762b" />
+
 
 
 ### 結論
