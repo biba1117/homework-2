@@ -343,9 +343,8 @@ int main()
 2
 ```
 
-：
+實際輸出：
 
-```text
 <img width="941" height="444" alt="image" src="https://github.com/user-attachments/assets/7427754f-de90-4b44-a8da-d2a4948e779f" />
 
 
